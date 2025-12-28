@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-27T11:23:17 IST" name="Suite" finished-at="2025-12-27T11:24:26 IST" duration-ms="69048">
+    <groups>
+    </groups>
+    <test started-at="2025-12-27T11:23:17 IST" name="Test" finished-at="2025-12-27T11:24:26 IST" duration-ms="69048">
+      <class name="Maven8pmBatch2.WebDriverConcept">
+        <test-method signature="loginUsingCorrectCreds()[pri:0, instance:Maven8pmBatch2.WebDriverConcept@1623b78d]" started-at="2025-12-27T11:23:17 IST" name="loginUsingCorrectCreds" finished-at="2025-12-27T11:23:36 IST" duration-ms="18868" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginUsingCorrectCreds -->
+        <test-method signature="loginUsingCorrectPasswordaAndInCorrectUserName()[pri:0, instance:Maven8pmBatch2.WebDriverConcept@1623b78d]" started-at="2025-12-27T11:23:36 IST" name="loginUsingCorrectPasswordaAndInCorrectUserName" finished-at="2025-12-27T11:23:53 IST" duration-ms="16769" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginUsingCorrectPasswordaAndInCorrectUserName -->
+        <test-method signature="loginUsingInCorrectPasswordaAndCorrectUserName()[pri:0, instance:Maven8pmBatch2.WebDriverConcept@1623b78d]" started-at="2025-12-27T11:23:53 IST" name="loginUsingInCorrectPasswordaAndCorrectUserName" finished-at="2025-12-27T11:24:09 IST" duration-ms="16692" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginUsingInCorrectPasswordaAndCorrectUserName -->
+        <test-method signature="productSearch()[pri:0, instance:Maven8pmBatch2.WebDriverConcept@1623b78d]" started-at="2025-12-27T11:24:09 IST" name="productSearch" finished-at="2025-12-27T11:24:26 IST" duration-ms="16662" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productSearch -->
+      </class> <!-- Maven8pmBatch2.WebDriverConcept -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
